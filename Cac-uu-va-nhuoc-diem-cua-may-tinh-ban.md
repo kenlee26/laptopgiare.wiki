@@ -1,0 +1,1 @@
+Máy tính để bàn được thiết kế để đặt cố định tại một vị trí, thường là trên bàn do những đặc thù riêng về kích thước và điện. Cấu hình của máy tính để bàn thông thường nhất sẽ bao gồm một vỏ máy hay còn gọi là case dùng để chứa nguồn máy, bo mạch chủ. Ngoài ra, máy tính còn có đĩa lưu trữ  một bàn phím, chuột và màn hình máy tính, loa, máy in.
